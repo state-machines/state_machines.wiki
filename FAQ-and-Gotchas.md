@@ -17,5 +17,13 @@ after_transition all => :paid, do: :process_payment
 after_transition on: :paid, do: :process_payment
 ```
 
+### Will `:do` accept an array?
+
+Yes, even though there aren't examples in the readme, the following is valid:
+
+Given you want to `:process_payment` and `:notify_paid` upon a transition to state `:paid`:
+```ruby
+after_transition all => :paid, do: [:process_payment, :notify_paid]
+```
 
  
