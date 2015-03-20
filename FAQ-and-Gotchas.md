@@ -19,7 +19,7 @@ after_transition on: :paid, do: :process_payment
 
 ### Will `:do` accept an array?
 
-Yes, even though there aren't examples in the readme, the following is valid:
+Yes, even though there aren't examples in the readme, an array is valid input.
 
 Given you want to `:process_payment` and `:notify_paid` upon a transition to state `:paid`:
 ```ruby
