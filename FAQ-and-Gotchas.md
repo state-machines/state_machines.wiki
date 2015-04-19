@@ -1,5 +1,10 @@
 # FAQ and Gothchas
 
+## `transition`
+
+### Will `:if` and `:unless` accept an array?
+
+Yes, even though there aren't examples in the readme, an array is valid input.  @see [branch#matches_conditions?](https://github.com/state-machines/state_machines/blob/master/lib/state_machines/branch.rb#L177)
 ## `after_transition` 
 
 ### `:on` vs. `:this => :that`
